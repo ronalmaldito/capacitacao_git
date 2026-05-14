@@ -1,0 +1,17 @@
+1 - abrimos um novo repositório no GitHub 
+2 - criamos uma pasta aulas Byron > semana1 > aula1
+3 - abrimos a pasta aula1 usando o vscode
+4 - abrimos o terminal " ctrl+" " e digitamos de acordo com o GitHub
+
+comandos: git log: vai listar todos os últimos commits que fizemos 
+	  git status : vai mostrar os status do arquivo
+	  git clear: limpa o terminal
+	  git reset ."": retorna antes da sua modificação
+	  git commit -m "...": vai adicionar um commit,  é tipo um vc adicionar um capítulo a um livro, nesse caso, mostrando as 	modificações que vc realizou neste capítulo.
+
+oq aprendemos do controle do git no arquivo? 
+ -temos 4 estágios dos arquivos que criamos dentro do da pasta aula1 > README.md
+ 	estágios: Untracked:no momento o seu arquivo ainda não foi adicionado e ele não está sendo monitorado pelo git
+		  staged: git add .   ao adicionar o arquivo agora ele está pronto para ser "comitado"
+		  unmodified: ao comitar o arquivo vai ser declarado como " não modificado"
+		  Modified : após editar o arquivo, o vscode vai alerta-lo que o arquivo foi modificado, vc pode digitar git diff para ver 		as diferenças de modificações entre esse os últimos arquivos.
